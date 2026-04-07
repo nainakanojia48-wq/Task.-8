@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2c7be5;
+    padding: 15px 20px;
+    color: white;
+}
+
+/* NORMAL LINKS */
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+/* HAMBURGER BUTTON */
+.hamburger {
+    display: none;
+    font-size: 25px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* SIDE MENU */
+.side-menu {
+    position: absolute;
+    top: 60px;
+    right: -220px;
+    width: 200px;
+    height: 100vh;
+    background: #333;
+    padding-top: 20px;
+    transition: 0.3s;
+}
+
+.side-menu a {
+    display: block;
+    color: white;
+    padding: 10px;
+    text-decoration: none;
+}
+
+/* TOGGLE USING :focus */
+.hamburger:focus + .side-menu {
+    right: 0;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 600px) {
+
+    .nav-links {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+    }
+}
